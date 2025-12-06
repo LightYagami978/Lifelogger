@@ -1,0 +1,5 @@
+{
+  "name": "LifeLogger",
+  "description": "A cross-platform activity logger for tracking habits, workouts, and study sessions with built-in analytics and AI insights.",
+  "requestFramePermissions": []
+}
